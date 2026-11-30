@@ -49,7 +49,7 @@ title: Home
   <div class="publication-list">
     <article class="publication-card">
       <div class="publication-card__heading">
-        <p class="eyebrow">OECD Roundtables on Competition Policy Papers, No. 345 · 2026</p>
+        <p class="eyebrow">OECD Roundtables on Competition Policy Papers, No. 345 · November 2026</p>
         <h3>Impact assessment of competition authorities’ activities: Expanding the dialogue</h3>
       </div>
       <p class="publication-authors">Alessandra Tonazzi and Guido Bongioanni</p>
@@ -60,18 +60,30 @@ title: Home
         <a class="text-link" href="https://doi.org/10.1787/9e940fa7-en" target="_blank" rel="noopener">Read paper <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-  </div>
+    <article class="publication-card">
+      <div class="publication-card__heading">
+        <p class="eyebrow">Alleanza per Torino · April 2026</p>
+        <h3>Turin as a University City</h3>
+      </div>
+      <p class="publication-authors">Coordinated by Pietro Garibaldi, with contributions from Filippo Bonetto, Guido Bongioanni, Alberto De Marco, Federica Joe Gardella, Giulia Gitti, Erica Mangione, and Francesco Pugno</p>
+      <div class="publication-abstract">
+        <p><strong>Abstract summary.</strong> This white book examines the economic, demographic, and urban role of Turin’s universities and student population. It considers the opportunities and pressures associated with a growing university city, including housing, mobility, and public space. It proposes a strategy based on attracting students and academic institutions, coordinating local stakeholders, and supporting urban regeneration.</p>
+      </div>
+      <div class="publication-actions">
+        <a class="text-link" href="https://www.alleanzapertorino.it/wp-content/uploads/2026/04/APT_UniversitaWhiteBook_WEB.pdf" target="_blank" rel="noopener">Read paper <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
 
-  <ul class="featured-links">
-    <li>
-      <span>April 2026</span>
-      <a href="https://www.alleanzapertorino.it/wp-content/uploads/2026/04/APT_UniversitaWhiteBook_WEB.pdf" target="_blank" rel="noopener">White Book with Alleanza per Torino on Turin as a University City <span aria-hidden="true">↗</span></a>
-    </li>
-    <li>
-      <span>February 2018</span>
-      <a href="https://www.ilsole24ore.com/art/hackitalia-vincitori-ma-e-incentivi-l-industria-40-AEWC8O6D" target="_blank" rel="noopener">Tackling Italy's productivity slowdown <em>(Il Sole 24 Ore)</em> <span aria-hidden="true">↗</span></a>
-    </li>
-  </ul>
+    <article class="publication-card">
+      <div class="publication-card__heading">
+        <p class="eyebrow">Il Sole 24 Ore · February 2018</p>
+        <h3>Tackling Italy's productivity slowdown</h3>
+      </div>
+      <div class="publication-actions">
+        <a class="text-link" href="https://www.ilsole24ore.com/art/hackitalia-vincitori-ma-e-incentivi-l-industria-40-AEWC8O6D" target="_blank" rel="noopener">Read article <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </div>
 </section>
 
 <section class="home-section" id="contact" aria-labelledby="contact-heading">
