@@ -46,6 +46,22 @@ title: Home
   <p class="eyebrow">Policy &amp; media</p>
   <h2 id="policy-heading">Public-facing work</h2>
 
+  <div class="publication-list">
+    <article class="publication-card">
+      <div class="publication-card__heading">
+        <p class="eyebrow">OECD Roundtables on Competition Policy Papers, No. 345 · 2026</p>
+        <h3>Impact assessment of competition authorities’ activities: Expanding the dialogue</h3>
+      </div>
+      <p class="publication-authors">Alessandra Tonazzi and Guido Bongioanni</p>
+      <div class="publication-abstract">
+        <p><strong>Abstract summary.</strong> Competition authorities use a range of methods to understand and demonstrate the effects of enforcement, merger decisions, advocacy, and market studies. This note reviews approaches ranging from estimates of expected consumer benefits to evaluations of realised market outcomes. Drawing on OECD work and experiences across jurisdictions, it discusses the trade-offs in data needs, complexity, and scope, and argues that complementary tools are needed to support accountability, communication, and institutional learning.</p>
+      </div>
+      <div class="publication-actions">
+        <a class="text-link" href="https://doi.org/10.1787/9e940fa7-en" target="_blank" rel="noopener">Read paper <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </div>
+
   <ul class="featured-links">
     <li>
       <span>April 2026</span>
