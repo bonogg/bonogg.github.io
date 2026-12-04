@@ -1,16 +1,44 @@
 <!doctype html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ site.lang | default: 'en' }}"{% if layout.portfolio %} data-type="service" data-radius="sharp" data-buttons="solid" data-motion{% endif %}>
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% include meta.html %}
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-    <script defer src="{{ '/assets/js/main.js' | relative_url }}"></script>
+    {% if layout.portfolio %}
+      <meta name="page-type" content="service">
+      <meta name="site-kind" content="other">
+      <meta name="theme-color" content="#000000">
+      <link rel="stylesheet" href="{{ '/assets/motion/motion.css' | relative_url }}">
+      <link rel="modulepreload" href="{{ '/assets/moments/moments.js' | relative_url }}">
+      <link rel="modulepreload" href="{{ '/assets/moments/lib.js' | relative_url }}">
+      <link rel="modulepreload" href="{{ '/assets/moments/word-highlight/moment.js' | relative_url }}">
+      <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+      <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+      <script type="module" src="{{ '/assets/motion/motion.js' | relative_url }}"></script>
+      <script type="module" src="{{ '/assets/moments/moments.js' | relative_url }}"></script>
+    {% endif %}
   </head>
-  <body>
-    <main class="site-main">
+  <body{% if layout.portfolio %} class="portfolio"{% endif %}>
+    {% if layout.portfolio %}
+    <header class="masthead nav">
+      <a class="skip-link" href="#main">Skip to content</a>
+      <div class="wrap masthead__inner">
+        <a class="masthead__mark" href="#top" aria-label="Guido Bongioanni, home">GB</a>
+        <nav class="masthead__nav" aria-label="Main navigation">
+          <a href="#research">Research</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#policy-media">Policy &amp; media</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    {% else %}
+      <a class="skip-link" href="#main">Skip to content</a>
+    {% endif %}
+    <main class="site-main" id="main" tabindex="-1">
       {{ content }}
     </main>
-    {% include footer.html %}
+    {% unless layout.portfolio %}{% include footer.html %}{% endunless %}
   </body>
 </html>

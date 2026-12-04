@@ -6,7 +6,7 @@
   border: 1px solid $border-color;
   border-radius: 0.45rem;
   background: $surface;
-  box-shadow: 0 0.25rem 1rem rgba(23, 43, 77, 0.05);
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.05);
 }
 
 .card--link {
@@ -31,7 +31,7 @@
 
 .card--link:hover {
   border-color: $brand-color;
-  box-shadow: 0 0.6rem 1.45rem rgba(23, 43, 77, 0.12);
+  box-shadow: 0 0.6rem 1.45rem rgba(0, 0, 0, 0.12);
   color: $ink;
   transform: translateY(-0.15rem);
 }

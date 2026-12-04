@@ -1,48 +1,27 @@
 ---
 layout: default
+portfolio: true
 ---
 
-<section class="profile-hero">
-  <div class="container profile-hero__inner">
-    {% if site.avatar %}
-      <div class="profile-hero__portrait">
-        <img class="profile-hero__avatar" src="{{ site.avatar | relative_url }}" alt="Portrait of {{ site.title }}">
-        <div class="profile-socials profile-socials--portrait" aria-label="Profile links">
-          <a class="profile-social" href="{{ site.twitter }}" target="_blank" rel="noopener" aria-label="Guido Bongioanni on X" title="X">
-            <img class="profile-social__icon" src="{{ '/assets/img/x.svg' | relative_url }}" alt="">
-          </a>
-          <a class="profile-social" href="{{ site.github_link }}" target="_blank" rel="noopener" aria-label="Guido Bongioanni on GitHub" title="GitHub">
-            <img class="profile-social__icon" src="{{ '/assets/img/github.svg' | relative_url }}" alt="">
-          </a>
-          <a class="profile-social profile-social--eui" href="mailto:guido.bongioanni@eui.eu" aria-label="Email Guido Bongioanni at the European University Institute" title="Email at EUI">
-            <img class="profile-social__eui-logo" src="{{ '/assets/img/eui-logo.svg' | relative_url }}" alt="">
-          </a>
-        </div>
-        <div class="profile-emails">
-          <a href="mailto:guido.bongioanni@eui.eu">guido.bongioanni@eui.eu</a>
-          <a href="mailto:guido.bongioanni@gmail.com">guido.bongioanni@gmail.com</a>
+<section class="hero hero--split profile-hero" id="top" aria-labelledby="hero-heading" data-enter>
+  <div class="wrap hero__wrap">
+    <div class="hero__split hero-text">
+      <div class="hero__copy">
+        <h1 id="hero-heading">{{ site.title }}</h1>
+        <p class="hero__role">Ph.D. candidate in Economics<br>European University Institute</p>
+        <p class="hero__lead">I study industrial organization and labour economics, with additional interests in economic networks and industrial policy.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#research">Read working papers <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--secondary" href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener">Read CV <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-    {% endif %}
-    <div class="profile-hero__copy">
-      <h1>{{ site.title }}</h1>
-      <p class="profile-hero__summary">Welcome. I am a sixth-year Ph.D. candidate at the European University Institute's Economics department.</p>
-      <p class="profile-hero__summary">I am advised by <a href="https://sites.google.com/site/coopereconomics/" target="_blank" rel="noopener">Russell Cooper</a> and <a href="https://sites.google.com/site/giancarlocorsetti/" target="_blank" rel="noopener">Giancarlo Corsetti</a>.</p>
-      <p class="profile-hero__summary">My research is at the intersection of industrial organization and labour economics, with additional interests in economic networks and industrial policy.</p>
-      <p class="profile-hero__summary">I mostly enjoy working with structural models and novel or unconventional datasets.</p>
-      <p class="profile-hero__summary">I currently work as a Junior Consultant at the OECD Competition Division.</p>
-      <p class="profile-hero__summary">Before joining the EUI, I worked as a pre-doctoral research assistant at IESE Business School for Carles Vergara and Núria Mas.</p>
-      <div class="action-links" aria-label="Profile links">
-        <a class="button" href="#research">Research</a>
-        <a class="button button--quiet" href="#teaching">Teaching</a>
-        <a class="button button--quiet" href="#policy-media">Policy &amp; Media</a>
-        <a class="button button--quiet" href="#contact">Contact</a>
-        <a class="button button--quiet" href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener">CV</a>
-      </div>
+      {% if site.avatar %}
+        <div class="hero__media" data-enter-media>
+          <img class="hero__portrait" src="{{ site.avatar | relative_url }}" width="800" height="800" alt="Portrait of {{ site.title }}" data-source="client" data-subject="Guido Bongioanni" fetchpriority="high">
+        </div>
+      {% endif %}
     </div>
   </div>
 </section>
 
-<div class="container home-content">
-  {{ content }}
-</div>
+{{ content }}
