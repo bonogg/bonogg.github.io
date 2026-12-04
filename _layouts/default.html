@@ -4,12 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% include meta.html %}
-    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    {% assign stylesheet_version = site.time | date: '%s' %}
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ stylesheet_version }}">
     {% if layout.portfolio %}
       <meta name="page-type" content="service">
       <meta name="site-kind" content="other">
       <meta name="theme-color" content="#000000">
-      <link rel="stylesheet" href="{{ '/assets/motion/motion.css' | relative_url }}">
+      <link rel="stylesheet" href="{{ '/assets/motion/motion.css' | relative_url }}?v={{ stylesheet_version }}">
       <link rel="modulepreload" href="{{ '/assets/moments/moments.js' | relative_url }}">
       <link rel="modulepreload" href="{{ '/assets/moments/lib.js' | relative_url }}">
       <link rel="modulepreload" href="{{ '/assets/moments/word-highlight/moment.js' | relative_url }}">

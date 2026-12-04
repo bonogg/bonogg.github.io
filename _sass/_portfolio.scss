@@ -46,8 +46,8 @@ html[data-motion] { scroll-behavior: auto; }
 }
 
 .portfolio .wrap {
-  width: min(var(--wrap-width), 100% - var(--edge) * 2);
-  max-width: none;
+  width: calc(100% - var(--edge) - var(--edge));
+  max-width: var(--wrap-width);
   margin-inline: auto;
 }
 
@@ -127,7 +127,7 @@ html[data-motion] { scroll-behavior: auto; }
 
 .masthead__inner a:is(:hover, :focus-visible) { background-size: 100% 1px; }
 .masthead .skip-link {
-  left: max(var(--edge), (100% - var(--wrap-width)) / 2);
+  left: max(var(--edge), calc((100% - var(--wrap-width)) / 2));
   color: $brand-dark;
 }
 
