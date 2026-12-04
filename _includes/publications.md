@@ -1,5 +1,6 @@
 <div class="publication-list">
   {% for publication in site.data.publications.main %}
+    {% if publication.hidden %}{% continue %}{% endif %}
     <article class="publication-card" id="{{ publication.title | slugify }}">
       <div class="publication-card__heading">
         <h3>{{ publication.title }}</h3>

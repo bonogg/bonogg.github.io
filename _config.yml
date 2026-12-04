@@ -28,6 +28,8 @@ favicon_dark: /assets/img/favicon-dark.png
 
 # The following files will be removed from the generated website.
 exclude:
+  # Temporarily keep the hidden industrial policy paper out of the site build.
+  - files/industrial_policy_note.pdf
   - .bundle/
   - vendor/
   - Gemfile
