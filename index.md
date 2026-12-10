@@ -62,6 +62,19 @@ description: Guido Bongioanni is a Ph.D. candidate in Economics at the European 
       </article>
       <article class="publication-card">
         <div class="publication-card__heading">
+          <p class="publication-meta">OECD · 2026</p>
+          <h3>OECD Competition Trends 2026</h3>
+        </div>
+        <details class="publication-abstract">
+          <summary>Summary</summary>
+          <p>This annual report presents an overview of competition trends across jurisdictions, drawing on data from competition authorities and examining their enforcement and policy activity.</p>
+        </details>
+        <div class="publication-actions">
+          <a class="text-link" href="https://www.oecd.org/en/publications/oecd-competition-trends-2026_8fc631c1-en.html" target="_blank" rel="noopener">Read report <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="publication-card">
+        <div class="publication-card__heading">
           <p class="publication-meta">Alleanza per Torino · April 2026</p>
           <h3>Turin as a University City</h3>
         </div>
