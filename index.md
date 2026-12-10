@@ -62,7 +62,7 @@ description: Guido Bongioanni is a Ph.D. candidate in Economics at the European 
       </article>
       <article class="publication-card">
         <div class="publication-card__heading">
-          <p class="publication-meta">OECD · 2026</p>
+          <p class="publication-meta">OECD · December 2026</p>
           <h3>OECD Competition Trends 2026</h3>
         </div>
         <details class="publication-abstract">
